@@ -1,0 +1,242 @@
+{
+  "Metadata": {
+    "title": "Sky Construction Real Estate | Build with Confidence",
+    "description": "General contracting, finishing, real estate marketing, and full project supervision — New Cairo and across Egypt.",
+    "keywords": "Sky Construction, general contracting, finishing, New Cairo, real estate marketing, Egypt, construction, fit-out, permits, supervision",
+    "ogImageAlt": "Sky Construction Real Estate — construction and finishing in New Cairo"
+  },
+  "a11y": {
+    "skipToMain": "Skip to main content"
+  },
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "process": "Process",
+    "contact": "Contact",
+    "cta": "Get a Quote",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "brandName": "Sky Construction Real Estate",
+    "logoAlt": "Sky Construction Real Estate logo"
+  },
+  "Hero": {
+    "brandLine": "Sky Construction Real Estate",
+    "headline": "A name worthy of our clients' trust",
+    "subheadline": "From structural work and permits to interior finishing and marketing — one partner for your project in New Cairo and beyond.",
+    "cta": "Get a Free Estimate",
+    "scrollHint": "Scroll to explore"
+  },
+  "TrustBar": {
+    "sectionTitle": "Our milestones",
+    "projects": "Projects delivered",
+    "years": "Years of experience",
+    "clients": "Satisfied clients",
+    "awards": "Awards earned"
+  },
+  "About": {
+    "imageAlt": "Sky Construction team on site",
+    "eyebrow": "About us",
+    "title": "Built on trust. Driven by delivery.",
+    "lead": "Sky Construction Real Estate combines engineering discipline, clear communication, and on-site supervision for homes and businesses across Greater Cairo — with a strong focus on New Cairo.",
+    "missionTitle": "Our mission",
+    "missionBody": "Deliver contracting and finishing work that is safe, documented, and aligned with your budget — with marketing support when you need to reach the right buyers.",
+    "visionTitle": "Our vision",
+    "visionBody": "To be a go-to name in Egyptian real estate and construction: trusted on site, sharp on timelines, and transparent in every handover.",
+    "learnMore": "Learn more"
+  },
+  "Services": {
+    "eyebrow": "What we do",
+    "title": "Services tailored to your project",
+    "subtitle": "Seven integrated lines of work — from structure to sales support — so you deal with one accountable team.",
+    "general": {
+      "title": "General contracting",
+      "description": "Full-scope execution of structural and civil works with coordinated subcontractors, safety protocols, and progress reporting."
+    },
+    "consulting": {
+      "title": "Engineering consulting",
+      "description": "Technical studies, value engineering, and design coordination to keep your project buildable and code-compliant."
+    },
+    "marketing": {
+      "title": "Real estate marketing",
+      "description": "Positioning, listings, and outreach so residential or commercial units reach serious buyers and tenants faster."
+    },
+    "finishing": {
+      "title": "Finishing & décor",
+      "description": "Interior execution including MEP fit-out, partitions, flooring, ceilings, and final detailing to handover standard."
+    },
+    "licensing": {
+      "title": "Permits & licensing",
+      "description": "Support through approvals and municipality requirements — fewer surprises on site and a clearer path to completion."
+    },
+    "planning": {
+      "title": "Planning & execution",
+      "description": "Programme, procurement, and field sequencing aligned with your milestones and cash-flow reality."
+    },
+    "supervision": {
+      "title": "Full project supervision",
+      "description": "Owner-representative oversight from first excavation to keys — quality checks, snagging, and documented sign-offs."
+    }
+  },
+  "Videos": {
+    "eyebrow": "Video gallery",
+    "title": "See our work in motion",
+    "subtitle": "Tap play to stream from Facebook — nothing loads until you choose, so your first paint stays fast.",
+    "playButton": "Play video",
+    "videoLabel": "Video {n}",
+    "iframeTitle": "Facebook video {n}"
+  },
+  "Projects": {
+    "eyebrow": "Knowledge & portfolio",
+    "title": "Insights we share with you",
+    "subtitle": "Short articles from our field experience — permits, supervision, and finishing — plus project moments from our sites.",
+    "readMore": "Read more",
+    "close": "Close",
+    "items": {
+      "article1": {
+        "title": "Why building permits matter before you pour concrete",
+        "excerpt": "Skipping or rushing licensing steps can freeze work, trigger fines, or force costly rework. Here is how we think about approvals in Greater Cairo.",
+        "fullText": "In residential and commercial builds across New Cairo and similar developments, the permit path is not paperwork for its own sake — it aligns your structure with civil defense, utilities, and municipal rules before work hardens into expensive mistakes.\n\nWe recommend locking the scope of licensed drawings early, then tracking each approval with a simple checklist: structural review, utilities, façades where applicable, and occupation or delivery permits depending on use. When owners involve the contractor in this loop early, site progress stays predictable and handover dates become realistic.\n\nSky Construction supports clients through permit extraction and coordination so field teams are not left waiting on ambiguous sign-offs. If you are comparing bids, ask how each firm documents compliance — it is often the difference between a smooth build and a stop-start site."
+      },
+      "article2": {
+        "title": "Site supervision: the layer that protects your budget",
+        "excerpt": "Independent oversight catches misaligned rebar, incomplete MEP sleeves, and finish defects before they are buried behind walls.",
+        "fullText": "Supervision is not only about safety hats and daily logs. It is the discipline of comparing executed work to approved drawings at the right milestones — foundations, slabs, blockwork, MEP rough-in, and finishes.\n\nOn busy sites, small deviations compound: a sleeve missed today becomes a chase through finished tile tomorrow. A clear supervision rhythm — with photo records and signed inspection points — reduces variation orders and keeps subcontractors aligned.\n\nOur teams act as the owner’s eyes when requested, from first excavation to snagging. Transparency beats heroics: regular short reports beat a crisis meeting after concrete is cast."
+      },
+      "article3": {
+        "title": "Finishing quality: a practical handover checklist",
+        "excerpt": "Before you accept keys, walk paint, joinery, wet areas, and services with a structured punch list — not a quick glance.",
+        "fullText": "Handover should never be a rushed signature. For finishing and fit-out, we group checks into lighting and power points, HVAC and exhaust, wet-area waterproofing and grout, doors and hardware, paint uniformity, and stone or tile continuity.\n\nNatural light reveals paint defects that artificial light hides; running water exposes drainage noise and leaks. Documenting issues with photos and locations lets teams close snags in one pass instead of repeated visits.\n\nWe train clients to treat handover as a collaborative sign-off: clear lists, agreed dates for fixes, then keys. That is how trust in the final product matches trust in the structure beneath it."
+      }
+    }
+  },
+  "Process": {
+    "eyebrow": "How we work",
+    "title": "From first call to final key",
+    "subtitle": "A clear, documented process keeps your schedule, budget, and quality targets aligned — with one accountable team at every milestone.",
+    "consult": {
+      "title": "Consultation",
+      "description": "We listen to your vision, site constraints, and success criteria — then align scope, budget bands, and delivery expectations."
+    },
+    "design": {
+      "title": "Planning & design",
+      "description": "Our engineers and designers translate requirements into coordinated drawings, specifications, and permits-ready packages."
+    },
+    "build": {
+      "title": "Construction",
+      "description": "Field crews execute with disciplined sequencing, daily safety checks, and transparent progress reporting."
+    },
+    "quality": {
+      "title": "Quality check",
+      "description": "Rigorous inspections at every critical stage — from hidden works to finishes — with documented sign-offs."
+    },
+    "handover": {
+      "title": "Handover",
+      "description": "Structured commissioning, as-built documentation, and training so your team is ready from day one."
+    }
+  },
+  "Testimonials": {
+    "eyebrow": "Client voices",
+    "title": "What our partners say",
+    "subtitle": "Feedback from homeowners and businesses we have supported in Greater Cairo.",
+    "items": {
+      "a": {
+        "quote": "We worked with Sky Construction on finishing our apartment in New Cairo. Timeline discipline and pricing clarity were excellent, and site supervision was consistent throughout.",
+        "name": "Previous client",
+        "role": "New Cairo"
+      }
+    }
+  },
+  "CtaBanner": {
+    "eyebrow": "Start your project",
+    "headline": "Ready to build your dream project?",
+    "subtext": "Tell us about your timeline and goals — our estimators respond within one business day with next steps.",
+    "cta": "Request a free estimate"
+  },
+  "ContactForm": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your build",
+    "subtitle": "Share a few details and we’ll schedule a consultation with the right specialists.",
+    "fields": {
+      "name": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "projectType": "Project type",
+      "budgetRange": "Budget range",
+      "message": "Message"
+    },
+    "placeholders": {
+      "select": "Select…"
+    },
+    "projectTypes": {
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "infrastructure": "Infrastructure",
+      "interior": "Interior & fit-out",
+      "renovation": "Renovation",
+      "other": "Other"
+    },
+    "budgetRanges": {
+      "under500k": "Under 500,000 EGP",
+      "500k1_5m": "500,000 – 1.5M EGP",
+      "1_5m3m": "1.5M – 3M EGP",
+      "3m5m": "3M – 5M EGP",
+      "over5m": "Over 5M EGP",
+      "undecided": "Not sure yet"
+    },
+    "errors": {
+      "name": "Please enter at least 2 characters.",
+      "phone": "Enter a valid phone number.",
+      "email": "Enter a valid email address.",
+      "projectType": "Choose a project type.",
+      "budgetRange": "Choose a budget range.",
+      "message": "Please enter at least 10 characters."
+    },
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "toastSuccess": "Thanks — we received your message and will reply shortly.",
+    "toastError": "Something went wrong. Please try again in a moment.",
+    "contactBlockTitle": "Direct contact",
+    "phone": "+20 10 555 27262",
+    "phoneTel": "+201055527262",
+    "phoneSecondary": "+20 1018738693",
+    "phoneSecondaryTel": "+201018738693",
+    "whatsappCta": "Chat on WhatsApp",
+    "whatsappUrl": "https://wa.me/201055527262",
+    "emailAddress": "elsaedelmasri@gmail.com",
+    "address": "New Cairo, Cairo Governorate, Egypt",
+    "mapTitle": "Sky Construction — New Cairo area map"
+  },
+  "Footer": {
+    "brandName": "Sky Construction Real Estate",
+    "logoAlt": "Sky Construction Real Estate logo",
+    "blurb": "General contracting, finishing, and real estate marketing in Greater Cairo — supervised delivery you can trace from kickoff to handover.",
+    "quickLinksTitle": "Quick links",
+    "quickLinks": {
+      "services": "Services",
+      "projects": "Projects",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "contactTitle": "Contact",
+    "phone": "+20 10 555 27262",
+    "phoneTel": "+201055527262",
+    "phoneSecondary": "+20 1018738693",
+    "phoneSecondaryTel": "+201018738693",
+    "emailAddress": "elsaedelmasri@gmail.com",
+    "address": "New Cairo, Cairo Governorate, Egypt",
+    "socialTitle": "Follow us",
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp"
+    },
+    "copyright": "© {year} Sky Construction Real Estate. All rights reserved.",
+    "certifications": "Licensed contractor · Serving Greater Cairo & New Cairo",
+    "backToTop": "Back to top"
+  }
+}
